@@ -1,0 +1,2 @@
+-keep class com.rsvx7.wifiaudit.** { *; }
+-dontwarn org.jetbrains.annotations.**
